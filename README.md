@@ -1,13 +1,13 @@
-<pre>
-   .--.                .--.
-  : () '.____________.' () :      <b>Henrik Gombos</b>
-   '._                  _.'       CS &amp; Econ @ Cornell
-     /    o        o    \
-    |         __         |        building where AI systems meet real markets
-    |        (__)        |
-     \        \/        /         portfolio → <a href="https://henrik.business">henrik.business</a>
-      '.              .'
-        '-.________.-'
+<pre><a href="https://henrik.business"><img src="bear.svg" align="left" width="355" height="274" alt="A bear, drawn in text, spinning"></a>
+
+
+<b>Henrik Gombos</b>
+CS &amp; Econ @ Cornell
+
+building where AI systems
+meet real markets
+
+portfolio → <a href="https://henrik.business">henrik.business</a>
 </pre>
 
 <table>
