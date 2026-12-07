@@ -1,23 +1,49 @@
-## Henrik Gombos
+<pre>
+   .--.                .--.
+  : () '.____________.' () :      <b>Henrik Gombos</b>
+   '._                  _.'       CS &amp; Econ @ Cornell
+     /    o        o    \
+    |         __         |        building where AI systems meet real markets
+    |        (__)        |
+     \        \/        /         portfolio → <a href="https://henrik.business">henrik.business</a>
+      '.              .'
+        '-.________.-'
+</pre>
 
-CS + Business @ Cornell University | he/him
+<table>
+<tr><th align="left">Now</th><th align="left">Shipped</th></tr>
+<tr>
+<td valign="top">
 
-I build things at the intersection of AI systems and real-world markets. I'm driven, dedicated, and ambitious. More of my work at my portfolio! https://henrik.business
+**[Loadstone Labs](https://loadstonelabs.com)**, co-founder<br>
+<sub>132,000+ water-rights records ingested daily</sub>
 
-**Currently**
-- Founder & CTO @ [Loadstone Labs](https://loadstonelabs.com) — water rights intelligence platform for Colorado water attorneys and engineers; building automated valuation models for a ~$1T opaque asset class
-- Problem Design Engineer @ IdlExperts (fka Widget Factory) — structured evaluation of LLM code review quality for Reinforcement Learning Human-Feedback (RLHF) pipelines
-- Analyst @ [Cornell Venture Capital](https://www.cornellvc.com/)
-- Treasurer @ [Cornell Entrepreneurship Club](https://www.cornellec.com/), ex. Head of Operations
+**IdlExperts**, problem design engineer<br>
+<sub>RL environments for AI code review</sub>
 
-**Research**
-- Published a preprint on lexical diversity evaluation across frontier LLMs (Claude, Llama, GPT-4) — https://www.henrik.business/Comparative_Analysis_of_Lexical_Diversity_Across_Large_Language_Models.pdf
-- Research Engineer @ BU Questrom: empirical ad-tech privacy research with Prof. Garrett Johnson (Google Privacy Sandbox)
+**[Cornell Venture Capital](https://www.cornellvc.com/)**, analyst<br>
+<sub>early-stage products and markets</sub>
 
-**Open Source**
-- [Dracut]([https://https://github.com/dracut-ng/dracut]) — 20+ merged patches merged patches to the Linux boot process, shipping in Fedora, Debian, Ubuntu, Arch, Fedora, RHEL, SUSE
+**[Cornell Entrepreneurship Club](https://www.cornellec.com/)**, treasurer<br>
+<sub>~15k views in a week on the relaunched site</sub>
 
-**Stack**
-Python | Java | Zsh | TensorFlow, NumPy, Pandas | Vercel, Supabase, Railway, Render | Next.js
+</td>
+<td valign="top">
 
-**Languages:** English | Mandarin | Hungarian
+**[VerityBench](https://github.com/Henrik66/veritybench)**<br>
+<sub>1st Overall + Revenue Track</sub>
+
+**[CornellGuessr](https://github.com/Henrik66/cornellguessr)**<br>
+<sub>3,000 players in 24 hours</sub>
+
+**[dracut](https://github.com/dracut-ng/dracut)**<br>
+<sub>20+ patches in the Linux boot process, via Red Hat</sub>
+
+**[Lexical diversity in LLMs](https://www.henrik.business/Comparative_Analysis_of_Lexical_Diversity_Across_Large_Language_Models.pdf)**<br>
+<sub>MATTR across frontier models (paper)</sub>
+
+</td>
+</tr>
+</table>
+
+[henrik.business](https://henrik.business) · [LinkedIn](https://linkedin.com/in/henrikgombos) · [Writing](https://henrik.business/blog) · [Resume](https://henrik.business/resume.pdf) · hg526@cornell.edu
